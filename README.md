@@ -17,6 +17,11 @@ Full-stack online store: a JWT auth server and a shopping API (Spring Security, 
 - Pessimistic locking on stock updates to prevent overselling; JOIN FETCH to remove N+1 queries
 - HQL and Criteria API, soft delete, an AOP timing aspect and Jasypt-encrypted credentials
 
+### [SayIt Assistant](https://github.com/kanggeon123/SayIt-Assistant) — UC San Diego team project
+Voice-driven Java desktop assistant: a Swing client and a Java HTTP server that answer spoken questions with OpenAI Whisper and GPT, with MongoDB-backed accounts and history.
+- Worked on the HTTP server: token authentication and a thread pool for concurrent requests
+- Code reviews and merged teammates' pull requests in a 5-person team
+
 ## 🛠 Tech stack
 
 | | |
